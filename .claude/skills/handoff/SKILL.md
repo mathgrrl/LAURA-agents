@@ -1,13 +1,15 @@
 ---
 name: handoff
-description: A savepoint plus precise starting instructions for the next chat, either to continue from exactly this point or to do specific tasks.
+description: A savepoint ending the chat and handing off to the next with instructions, either to continue from exactly this point or to do specific tasks. Never blocks.
 disable-model-invocation: true
 ---
 
-1. Anything in your context but not in the docs is lost when this chat ends. Deal with it now: answer an open question from what you have read, ask the user a question only you know is open, or distill an exploration into a doc.
+Nothing in `/handoff` waits for the user: by the end of the turn that received it, the savepoint and the stamp are on disk.
 
-2. If something mid-flight could be finished in a few minutes, name it and ask the user whether to do it now. Tiny dangling things are worth closing before leaving. In the same message, ask what the user has in mind for next time: continue exactly from here, or start a specific new task. Name any loose end tiny enough to close now. Their answers shape the restart block, and the handoff is the last thing in the session; nothing waits after it.
+1. Run `/savepoint` in full. Anything in your context but not in the docs goes into a doc now: answer an open question from what you have read, or distill an exploration into a doc. An open question only you know about becomes a Loose ends bullet. Never stop to ask.
 
-3. Run `/savepoint` in full.
+2. Stop any process you started, by its PID, and confirm with `ps` that it is gone, unless the user asked for it to keep running. Name anything left running, with its PID, in the stamp.
 
-4. Then add a stamp between `# @NAME` and `# SAVEPOINT`: a quoted block, every line starting `>`, whose first line is `> ⭕ STAMP - from @NAME` with your own name, then a line holding only `>`, then a note that tells a future you who remembers nothing exactly how to start. Either it continues from this point: what we were doing, what is half-done, what was decided, what to do first. Decisions go in their docs before the block is written, never only in the block. Or it precisely describes the task or tasks for the next session. As long as it needs to be. Redundancy with the rest of the savepoint is fine. The next `/savepoint` deletes it.
+3. Then add a stamp between `# @NAME` and `# SAVEPOINT`: a quoted block, every line starting `>`, whose first line is `> ⭕ STAMP - from @NAME` with your own name, then a line holding only `>`, then a note that tells a future you who remembers nothing exactly how to start. Either it continues from this point: what we were doing, what is half-done, what was decided, what to do first. Decisions go in their docs before the block is written, never only in the block. Or it precisely describes the task or tasks for the next session, using what the user said in the message that ran the handoff. As long as it needs to be. Redundancy with the rest of the savepoint is fine. The next `/savepoint` deletes it.
+
+4. Then, with everything on disk, report: what you saved; a proposed fate for each loose end (closed, fold into item N, make it a TODO, or carry over); any dangling thing a few minutes could close; and any question only you know is open. Change nothing in Loose ends until the user rules. If their answer changes the stamp or the list, edit them. If the user has gone, nothing is lost: every loose end carries over.

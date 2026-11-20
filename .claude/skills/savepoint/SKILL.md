@@ -1,6 +1,6 @@
 ---
 name: savepoint
-description: Save the agent's state so the next chat in the daisy chain can pick up here. Never blocks.
+description: Write where things stand into the docs, so nothing lives only in the chat. Never blocks.
 disable-model-invocation: true
 ---
 

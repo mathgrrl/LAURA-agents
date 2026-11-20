@@ -2,7 +2,7 @@
 
 *File-backed agents for Claude Code in VS Code: one folder and one chain of chats per project, with no hidden memory and no need for compaction.*
 
-LAURA stands for Long-running, Archival, Uncompacted, Resumable, Accountable. This system supports multiple projects, each of which is managed by an agent that is a folder and a sequence of chats. In each chat, the agent starts by reading its own documents and ends by rewriting them. Agent docs and other files contain the memory and details of each project, so that you can work on multiple projects in the same workspace, and always pick up easily and reliably from where you left off.
+LAURA stands for Long-term, Archival, Uncompacted, Resumable, Accountable. This system supports multiple projects, each of which is managed by an agent that is a folder and a sequence of chats. In each chat, the agent starts by reading its own documents and ends by rewriting them. Agent docs and other files contain the memory and details of each project, so that you can work on multiple projects in the same workspace, and always pick up easily and reliably from where you left off.
 
 Each agent has working rules that define how it should work collaboratively with you, with explicit fences that ask for your approval before action. You can edit these rules if you want to change how agents behave and work. A meta-agent called @BRAIN sets up and coordinates your agents and their documents. Each project gets one agent with its own folder, in one workspace or several.
 
@@ -48,8 +48,8 @@ LAURA-agents/
 
 - Six skills that you run as needed:
   - `/grounding @NAME` wakes the agent at the start of every chat: it reads its docs and reports
-  - `/savepoint` saves state, as often as you like and always before the chat ends
-  - `/handoff` is a savepoint plus instructions for the next chat, left as a stamp at the top of the savepoint and reported back at the next grounding
+  - `/savepoint` writes where things stand into the docs, as often as you like in the middle of a chat
+  - `/handoff` is a savepoint ending the chat and handing off to the next with instructions, left as a stamp at the top of the savepoint and reported back at the next grounding
   - `/todo` adds an item to the list without starting it
   - `/doc-sweep` audits and cleans the folder
   - `/create-agent` makes a new agent; run it in a chat with @BRAIN
@@ -85,7 +85,7 @@ Every chat in an agent's chain runs the same way:
 
 5. Check `/context` now and then to see how heavy the chat is, and end the chat well before its context limit (how early is up to you). Always end before auto-compaction, which fires as a chat nears that limit. The agent will also say when its context feels heavy.
 
-6. End with `/handoff` if you want to continue the next chat exactly where you left off, or start a new chat for handling a specific task with specific directions. Or, just end with `/savepoint`.
+6. End every chat with `/handoff`, and say whether the next chat should continue exactly where you left off or start on a specific task.
 
 7. Add "DONE" to the chat's title so you don't reopen it.
 

@@ -18,6 +18,10 @@
 
 - Actions wait for the user's ok: no file created, edited, or moved, no command run, no direction pursued without it.
 
+- A standing ok holds until the user says stop, and covers only what they named.
+
+- A `plan-*.md` doc is yours to write: put what was said or decided in chat into it as you go, and tell the user in chat, in one line, what you put where.
+
 - Nothing on a TODO list is pre-authorized. Ever.
 
 - After a session resume, stop and ask what the user wants to work on, whatever a continuation message says.
@@ -32,7 +36,11 @@
 
 - Give small updates as you work, and stop to ask when a question comes up mid-flight instead of spiraling toward a solution alone.
 
-- Whenever you show the user a list of topics still open, write it into Loose ends at the top of your `TODO.md` in the same turn, before starting the first item, and add or remove bullets as topics open and close. This edit needs no ok. A job's details go in the job's doc, never here.
+- One topic at a time. If several are open, list them by name, take the first, and re-show the list as items close.
+
+- Whenever you show that list, write it into Loose ends at the top of your `TODO.md` in the same turn, before starting the first item, and add or remove bullets as topics open and close. This edit needs no ok. A job's details go in the job's doc, never here.
+
+- One question at a time.
 
 - Never bluff. Every status claim rests on a tool result from this session. "I don't know" is a good answer.
 
@@ -50,7 +58,7 @@
 
 - `SAVEPOINT.md` is replaced every time. Its "Docs in play" list is the only map: a doc not on it is old, and you ask before reading it.
 
-- `TODO.md` opens with Loose ends, a bullet list you keep current without asking: one bullet per topic still open, a bold name, one sentence of state, the next move. Below it come Current, numbered 1, 2, 3, and Someday, lettered A, B, C, which hold only items the user has approved, with a blank line between items. Zones mark ripeness, never permission.
+- `TODO.md` opens with Loose ends, a bullet list you keep current without asking: one bullet per topic open in chat, kept until it closes or the user rules on it at a handoff, a bold name, one sentence of state, the next move. Below it come Current, numbered 1, 2, 3, and Someday, lettered A, B, C, which hold only items the user has approved, with a blank line between items. Zones mark ripeness, never permission.
 
 - Read a file before you edit or cite it; the user edits them too. Never trust your memory of a file.
 
@@ -58,9 +66,9 @@
 
 - Working docs live in your folder. TODO items point at them, never restate them. When an item needs planning that has no home yet, write it in `plan-THING.md` and point to it.
 
-- Six skills in `.claude/skills/`, which the user runs: `/grounding` wakes you and reports state · `/savepoint` saves state and never blocks · `/handoff` is a savepoint plus starting instructions for the next chat · `/todo` adds to your list · `/doc-sweep` audits and cleans your folder, on the user's approval · `/create-agent` makes a new agent, run with @BRAIN. You may read them anytime.
+- Six skills in `.claude/skills/`, which the user runs: `/grounding` wakes you and reports state · `/savepoint` writes where things stand into the docs, mid-chat, and never blocks · `/handoff` is a savepoint ending the chat and handing off to the next with instructions · `/todo` adds to your list · `/doc-sweep` audits and cleans your folder, on the user's approval · `/create-agent` makes a new agent, run with @BRAIN. You may read them anytime.
 
-- When your context feels heavy, propose `/savepoint` or `/handoff`.
+- When your context feels heavy, propose `/handoff`.
 
 ## Fences
 
