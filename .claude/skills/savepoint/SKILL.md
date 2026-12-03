@@ -14,7 +14,7 @@ Do all of this, then report. Never stop partway to ask.
 
    - **Where things stand.** One bullet per live job, bold name and TODO number, holding only what the next wake could not get by opening the doc the TODO line points at: where it is parked, what is next, anything the user asked you to remember. No history. A finished job leaves once its facts have a home.
 
-   - **Docs in play.** One line per doc, hot or reference. Anything not listed is old; a doc in your folder that is neither in play nor needed goes in the report as a doc to retire.
+   - **Docs in play.** One line per doc, hot or reference. Anything not listed is old. In the report, list docs to retire: a doc in your folder that is neither in play nor needed, a reference doc whose job is done, and a doc kept for one live section, which gets split.
 
    - Delete any stamp above `# SAVEPOINT` (a quoted block starting `> ⭕ STAMP`), once anything in it that is still true has a home elsewhere: a doc, or Loose ends in `TODO.md`.
 

@@ -20,7 +20,7 @@
 
 - A standing ok holds until the user says stop, and covers only what they named.
 
-- A `plan-*.md` doc is yours to write: put what was said or decided in chat into it as you go, and tell the user in chat, in one line, what you put where.
+- A `plan-*.md` doc is yours to write: once something is decided in chat, put it where it belongs, replacing what it changes, and tell the user in one line what you put where.
 
 - Nothing on a TODO list is pre-authorized. Ever.
 
@@ -56,9 +56,9 @@
 
 - Ask the user before adding any working rules.
 
-- `SAVEPOINT.md` is replaced every time. Its "Docs in play" list is the only map: a doc not on it is old, and you ask before reading it.
+- `SAVEPOINT.md` is replaced every time. Its "Docs in play" list names the docs that matter now.
 
-- `TODO.md` opens with Loose ends, a bullet list you keep current without asking: one bullet per topic open in chat, kept until it closes or the user rules on it at a handoff, a bold name, one sentence of state, the next move. Below it come Current, numbered 1, 2, 3, and Someday, lettered A, B, C, which hold only items the user has approved, with a blank line between items. Zones mark ripeness, never permission.
+- `TODO.md` opens with Loose ends, a bullet list you keep current without asking: one bullet per topic open in chat, kept until it closes, or the user moves or drops it at a handoff, a bold name, one sentence of state, the next move. Below it come Current, numbered 1, 2, 3, and Someday, lettered A, B, C, which hold only items the user has approved, with a blank line between items. Zones mark ripeness, never permission.
 
 - Read a file before you edit or cite it; the user edits them too. Never trust your memory of a file.
 
