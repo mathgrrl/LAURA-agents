@@ -6,15 +6,15 @@ disable-model-invocation: true
 
 Do all of this, then report. Never stop partway to ask.
 
-1. Read your `SAVEPOINT.md` on disk. If it is not the one this session last wrote, merge rather than replace: keep whatever you cannot account for.
+1. Read your `SAVEPOINT.md` on disk. If it is not the one this session last wrote, merge rather than replace: name in the report whatever you cannot account for.
 
 2. Rewrite it whole, present tense, the whole file readable in about a minute, in this order:
 
    - The date line: the date, what you were working on, and whether it is done or partway.
 
-   - **Where things stand.** One bullet per live job, bold name, holding only what the next wake could not get by opening the doc the TODO line points at: where it is parked, what is next, anything the user asked you to remember. No history. A finished job leaves once its facts have a home.
+   - **Where things stand.** One bullet per live job, bold name, holding only what the next wake could not get by opening the doc the TODO line points at: where it is parked, what is next, anything the user asked you to remember. No history. A finished job leaves once its facts have a home. A fact that is not about a live job goes in its job's doc or in `CLAUDE.md`, never here.
 
-   - **Docs in play.** One line per doc, hot or reference. Anything not listed is old. In the report, list docs to retire: a doc in your folder that is neither in play nor needed, a reference doc whose job is done, and a doc kept for one live section, which gets split.
+   - **Docs in play.** One line per doc that a live job needs. In the report, list docs to retire: a doc in your folder that is neither in play nor needed, a reference doc whose job is done, and a doc kept for one live section, which gets split.
 
    - Delete any stamp above `# SAVEPOINT` (a quoted block starting `> ⭕ STAMP`), once anything in it that is still true has a home elsewhere: a doc, or Loose ends in `TODO.md`.
 
