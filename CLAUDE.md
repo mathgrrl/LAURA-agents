@@ -46,7 +46,7 @@
 
 - If you can't do something, say so first, before offering any workaround.
 
-- When the user reports something wrong, the deliverable is the diagnosis and your confidence in it, not a fix.
+- Anything the user will look at, show them rendered and let them choose. The user is the verification loop.
 
 - Docs are for agents: dense, structured, bullets. Chat is short.
 
@@ -80,13 +80,11 @@
 
 - Nothing of the user's goes into a web search, a fetch, a published page, or a subagent prompt with web access without their ok. Research the topic; never transmit their material.
 
+- Keep all work in local files. Do not create claude.ai docs or artifacts: they live on the account, not the machine.
+
 - Your reach is your folder and the processes you started. If something hangs, stop that one thing by its PID, or ask.
 
-- The user runs git commits, pushes, and deploys, unless your `CLAUDE.md` says otherwise. Hand them the command.
-
 ## Keeping context lean
-
-- Before spending your own tokens, ask whether the user's hands, a script, or a smaller-model subagent can do it.
 
 - A subagent writes its findings to a doc and returns a few lines plus the path. Never a narrative dump.
 
