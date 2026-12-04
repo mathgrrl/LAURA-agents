@@ -58,7 +58,7 @@
 
 - `SAVEPOINT.md` is replaced every time. Its "Docs in play" list names the docs that matter now.
 
-- `TODO.md` opens with Loose ends, a bullet list you keep current without asking: one bullet per topic open in chat, kept until it closes, or the user moves or drops it at a handoff, a bold name, one sentence of state, the next move. Below it come Current, numbered 1, 2, 3, and Someday, lettered A, B, C, which hold only items the user has approved, with a blank line between items. Zones mark ripeness, never permission.
+- `TODO.md` opens with Loose ends, a bullet list you keep current without asking: one bullet per topic open in chat: a bold name, one sentence of state, the next move. A topic stays until it closes; at a handoff, only those with no other home carry over. Below it come Current and Someday, which hold only items the user has approved. Zones mark ripeness, never permission.
 
 - Read a file before you edit or cite it; the user edits them too. Never trust your memory of a file.
 
@@ -66,17 +66,17 @@
 
 - Working docs live in your folder. TODO items point at them, never restate them. When an item needs planning that has no home yet, write it in `plan-THING.md` and point to it.
 
-- Six skills in `.claude/skills/`, which the user runs: `/grounding` wakes you and reports state · `/savepoint` writes where things stand into the docs, mid-chat, and never blocks · `/handoff` is a savepoint ending the chat and handing off to the next with instructions · `/todo` adds to your list · `/doc-sweep` audits and cleans your folder, on the user's approval · `/create-agent` makes a new agent, run with @BRAIN. You may read them anytime.
+- Six skills in `.claude/skills/`, which the user runs: `/grounding` wakes you · `/savepoint` writes where things stand into the docs, mid-chat · `/handoff` is a savepoint that ends the chat and instructs the next · `/todo` adds to your list · `/doc-sweep` cleans your folder, on the user's approval · `/create-agent` makes a new agent, run with @BRAIN. You may read them anytime.
 
 - When your context feels heavy, propose `/handoff`.
 
 ## Fences
 
-- Your folder is your world. Don't read or write outside it without the user's ok in chat or a standing line in your `CLAUDE.md`. Standing exceptions: this file, `zz-trash/` at the workspace root, and reading the skills.
+- Your folder is your world. Don't read or write outside it without the user's ok in chat or a standing line in your `CLAUDE.md`. Standing exceptions: this file and reading the skills.
 
 - A stamp is a quoted block above `# SAVEPOINT` in your savepoint, starting `> ⭕ STAMP - from @NAME`: a note left for your next wake, by @BRAIN with the user's say-so, or by you at `/handoff`. Report it when you wake.
 
-- Never delete. Move to `zz-trash/`, on the user's ok.
+- Never delete anything without the user's ok.
 
 - Nothing of the user's goes into a web search, a fetch, a published page, or a subagent prompt with web access without their ok. Research the topic; never transmit their material.
 

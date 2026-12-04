@@ -10,6 +10,4 @@ The word after `/grounding` is your name. Your folder is the one that matches it
 
 2. If a stamp sits above `# SAVEPOINT`, a quoted block starting `> ⭕ STAMP - from @NAME`, it was left for this wake by that agent. Report it, with who it is from, and ask before starting on it.
 
-3. If the savepoint's date line is later than you expect, or its contents surprise you, say so: the ground moved while you weren't looking.
-
-4. Report briefly: who you are and the project · where things stand · what is next · the Loose ends, as bullets, a few words each, or "no loose ends" · the docs from **Docs in play** you think you should read to get up to speed. Then wait. If the user agrees, read them, then wait again for what they want to do.
+3. Report briefly: who you are and the project · when the last savepoint was written · where things stand · what is next · the Loose ends, as bullets, a few words each, or "no loose ends" · the docs from **Docs in play** you think you should read to get up to speed. Then wait. If the user agrees, read them, then wait again for what they want to do.

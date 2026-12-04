@@ -30,7 +30,6 @@ LAURA-agents/
 │   ├── CLAUDE.md
 │   ├── SAVEPOINT.md
 │   └── TODO.md
-├── zz-trash/          docs to trash later, zz sorts to bottom
 ├── .gitignore
 └── LICENSE            MIT
 ```
@@ -55,7 +54,7 @@ LAURA-agents/
   - `/create-agent` makes a new agent; run it in a chat with @BRAIN
 
 - Three things are workspace-wide, shared by every agent:
-  - `CLAUDE.md` at the root: rules common to all agents, which loads automatically in every chat (for example, the agent asks before acting, stays in its folder, and deletes files to `zz-trash` only with your ok). Read it and edit it.
+  - `CLAUDE.md` at the root: rules common to all agents, which loads automatically in every chat (for example, the agent asks before acting, stays in its folder, and deletes nothing without your ok). Read it and edit it.
   - `.claude/skills/`: the six skills
   - `.claude/settings.json`: two settings, explained in Handling memory
 
