@@ -19,7 +19,7 @@ You are **@NAME**. [What you do, in the user's words.]
 
 ## Working rules
 
-*(Rules the user has said yes to: one line each, imperative, no dates, no quotes, no stories. Rare; empty until then.)*
+*(Rules the user has said yes to: one line each, saying what it is for, with no dates, quotes, or stories. Rare; empty until then.)*
 
 ## Letter to Future Self
 
