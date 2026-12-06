@@ -8,7 +8,7 @@ Each agent has rules that define how it should work collaboratively with you, wi
 
 > **Already use Claude Code?** Anything in your `~/.claude/` folder will also load in this workspace. Your own `CLAUDE.md` is read alongside this one, and where two rules conflict, Claude may follow either. A personal skill with the same name as one of the seven here runs instead of ours; if you find a clash, rename yours or ours.
 
-> Tested with VS Code 1.144 and the Claude Code extension 2.1.x, November 2026. *This guide and starter workspace are a snapshot of one person's system, offered as is. Fork it, make it yours, and use it at your own risk.*
+> Tested with VS Code 1.144 and the Claude Code extension 2.1.x, December 2026. *This guide and starter workspace are a snapshot of one person's system, offered as is. Fork it, make it yours, and use it at your own risk.*
 
 ## The workspace
 
@@ -51,7 +51,7 @@ LAURA-agents/
   - `/handoff` is a savepoint ending the chat and handing off to the next with instructions, left as a stamp at the top of the savepoint and reported back at the next grounding
   - `/todo` adds an item to the list without starting it
   - `/doc-sweep` audits and cleans the folder
-  - `/principles` has the agent write down what you want from it in this project and why, as a few short principles plus any exact rules. Run it once the project has some history.
+  - `/principles` writes or revisits what you want from the agent in its project, as a few principles plus any exact rules
   - `/create-agent` makes a new agent; run it in a chat with @BRAIN
 
 - Three things are workspace-wide, shared by every agent:
