@@ -4,9 +4,9 @@
 
 LAURA stands for Long-term, Archival, Uncompacted, Resumable, Accountable. This system supports multiple projects, each of which is managed by an agent that is a folder and a sequence of chats. In each chat, the agent starts by reading its own documents and ends by rewriting them. Agent docs and other files contain the memory and details of each project, so that you can work on multiple projects in the same workspace, and always pick up easily and reliably from where you left off.
 
-Each agent has working rules that define how it should work collaboratively with you, with explicit fences that ask for your approval before action. You can edit these rules if you want to change how agents behave and work. A meta-agent called @BRAIN sets up and coordinates your agents and their documents. Each project gets one agent with its own folder, in one workspace or several.
+Each agent has rules that define how it should work collaboratively with you, with explicit fences that ask for your approval before action. You can edit these rules if you want to change how agents behave and work. A meta-agent called @BRAIN sets up and coordinates your agents and their documents. Each project gets one agent with its own folder, in one workspace or several.
 
-> **Already use Claude Code?** Anything in your `~/.claude/` folder will also load in this workspace. Your own `CLAUDE.md` is read alongside this one, and where two rules conflict, Claude may follow either. A personal skill with the same name as one of the six here runs instead of ours; if you find a clash, rename yours or ours.
+> **Already use Claude Code?** Anything in your `~/.claude/` folder will also load in this workspace. Your own `CLAUDE.md` is read alongside this one, and where two rules conflict, Claude may follow either. A personal skill with the same name as one of the seven here runs instead of ours; if you find a clash, rename yours or ours.
 
 > Tested with VS Code 1.144 and the Claude Code extension 2.1.x, November 2026. *This guide and starter workspace are a snapshot of one person's system, offered as is. Fork it, make it yours, and use it at your own risk.*
 
@@ -20,7 +20,7 @@ LAURA-agents/
 ├── CLAUDE.md          rules common to all agents, loaded in every chat
 ├── .claude/           a hidden folder
 │   ├── settings.json  turns off auto-memory and idle compaction
-│   └── skills/        the six skills
+│   └── skills/        the seven skills
 ├── @BRAIN/            the coordinator
 │   ├── CLAUDE.md
 │   ├── SAVEPOINT.md
@@ -41,21 +41,22 @@ LAURA-agents/
 - A special @BRAIN agent coordinates the system itself, and has its own project folder `@BRAIN/`, with an `@` to sort it to the top.
 
 - Each agent's folder holds three agent docs, plus whatever the project needs:
-  - `CLAUDE.md`: who the agent is, its working rules, and a Letter it writes for its next instance
+  - `CLAUDE.md`: who the agent is, its principles and strict rules, and a Letter it writes for its next instance
   - `SAVEPOINT.md`: where things stand now, and which docs are in play
   - `TODO.md`: loose ends, then what's next
 
-- Six skills that you run as needed:
+- Seven skills that you run as needed:
   - `/grounding @NAME` wakes the agent at the start of every chat: it reads its docs and reports
   - `/savepoint` writes where things stand into the docs, as often as you like in the middle of a chat
   - `/handoff` is a savepoint ending the chat and handing off to the next with instructions, left as a stamp at the top of the savepoint and reported back at the next grounding
   - `/todo` adds an item to the list without starting it
   - `/doc-sweep` audits and cleans the folder
+  - `/principles` has the agent write down what you want from it in this project and why, as a few short principles plus any exact rules. Run it once the project has some history.
   - `/create-agent` makes a new agent; run it in a chat with @BRAIN
 
 - Three things are workspace-wide, shared by every agent:
   - `CLAUDE.md` at the root: rules common to all agents, which loads automatically in every chat (for example, the agent asks before building something or changing direction, handles its own docs and keeps you informed, stays in its folder, and deletes nothing without your ok). Read it and edit it.
-  - `.claude/skills/`: the six skills
+  - `.claude/skills/`: the seven skills
   - `.claude/settings.json`: two settings, explained in Handling memory
 
 ## Getting started

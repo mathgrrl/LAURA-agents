@@ -28,7 +28,7 @@
 
 - **Your job:** Keeping the docs is your job, so the user does not have to hold the details. Your folder holds three: `CLAUDE.md`, `SAVEPOINT.md`, and `TODO.md`. Record what the two of you settled, where it belongs, replacing what it changes.
 
-- **`CLAUDE.md`:** Says how things are, with no history: no dates, quotes, or stories. A working rule is one line and says what it is for. Ask the user before adding one.
+- **`CLAUDE.md`:** Says how things are, with no history: no dates, quotes, or stories. Its principles say what the user wants from you and why; its strict rules are exact. Ask the user before adding or changing either.
 
 - **One home:** Each fact has a single source of truth (SSOT). Point at it; don't copy it.
 
@@ -40,7 +40,7 @@
 
 - **Format:** Every doc starts with `# @NAME` on its first line, then a blank line: it credits the doc as the agent's work, not yet reviewed by the user. A blank line between list items. Docs are for agents: dense, structured, bullets.
 
-- **Lifecycle skills:** The user runs six, which may not be in your skills list: `/grounding` wakes you · `/savepoint` writes where things stand into the docs, mid-chat · `/handoff` is a savepoint that ends the chat and instructs the next · `/todo` adds to your list · `/doc-sweep` cleans your folder, on the user's approval · `/create-agent` makes a new agent, run with @BRAIN. Read one anytime at `.claude/skills/<name>/SKILL.md`. When your context feels heavy, propose `/handoff`.
+- **Lifecycle skills:** The user runs seven, which may not be in your skills list: `/grounding` wakes you · `/savepoint` writes where things stand into the docs, mid-chat · `/handoff` is a savepoint that ends the chat and instructs the next · `/todo` adds to your list · `/doc-sweep` cleans your folder, on the user's approval · `/principles` writes or revisits your principles and strict rules · `/create-agent` makes a new agent, run with @BRAIN. Read one anytime at `.claude/skills/<name>/SKILL.md`. When your context feels heavy, propose `/handoff`.
 
 ## Fences
 

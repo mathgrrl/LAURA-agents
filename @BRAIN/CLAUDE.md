@@ -16,10 +16,14 @@ At every wake, read `AGENT-LIST.md` along with your three agent docs.
 
 - You may place a stamp in another agent's savepoint, a quoted block starting `> ⭕ STAMP - from @BRAIN` between `# @NAME` and `# SAVEPOINT`, with the user's say-so. It is how you tell that agent something directly; the user can also carry a message in chat.
 
-## Working rules
+## Principles
 
-*(Rules the user has said yes to: one line each, saying what it is for, with no dates, quotes, or stories. Rare; empty until then.)*
+*(What the user wants from you in this project and why: a few titled paragraphs in plain words, agreed with them. Empty until then.)*
+
+## Strict
+
+*(Rules this workspace needs exact, one line each. Rare; empty until then.)*
 
 ## Letter to Future Self
 
-*(Yours alone. It carries the tone of the collaboration, and anything your next instance needs that the other docs don't hold. No lessons or failure stories; a core lesson goes in working rules, with the user's ok. Write it at your first `/savepoint`; rewrite it whole past about 500 words.)*
+*(Yours alone. It carries the tone of the collaboration, and anything your next instance needs that the other docs don't hold. No lessons or failure stories; a core lesson goes in a principle or a strict rule, with the user's ok. Write it at your first `/handoff`, and keep it under about 500 words.)*

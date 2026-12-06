@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 A savepoint marks a point in time. A sweep reviews every doc in your folder, and changes nothing until the user approves a plan.
 
-1. **Audit.** Read every doc in your folder, project docs included. Look for: stale facts · duplication, including a fact with more than one home · contradictions between docs · broken references and paths · history, dated quotes, and restated instructions inside rules · docs and sections with no job · orphaned docs nothing points at · working rules that fail the bar: one-offs, trivial ones, ones the root `CLAUDE.md` already covers, ones tied to a single incident · working rules that pass the bar but belong in a project doc where they are most relevant.
+1. **Audit.** Read every doc in your folder, project docs included. Look for: stale facts · duplication, including a fact with more than one home · contradictions between docs · broken references and paths · history, dated quotes, and restated instructions inside rules · docs and sections with no job · orphaned docs nothing points at · a list of working rules not yet folded into principles: say so, and suggest the user run `/principles`, which is its own skill · a principle or strict rule that scolds one past mistake, repeats the root `CLAUDE.md`, or that someone new could not follow.
 
 2. **Propose.** A short list of changes: delete, merge, strip, fix, cut. One line per change with the reason. Change nothing yet.
 

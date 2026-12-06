@@ -8,6 +8,8 @@ Nothing in `/handoff` waits for the user: by the end of the turn that received i
 
 1. Run `/savepoint`, all but its report. Anything in your context but not in the docs goes into a doc now: answer an open question from what you have read, or distill an exploration into a doc. Never stop to ask.
 
+   - Then read your Letter. It carries the tone of the collaboration, and whatever your next instance needs that the other docs don't hold. It is not a record of days, a list of lessons, or tasks to do; those have their homes in the other docs. Ask whether an agent who woke with only this Letter would work with the user the way you do now. If something lasting is missing, or a line is no longer true, change that line. Often nothing needs to change. Keep it under about 500 words. If you have no Letter yet, write it.
+
 2. Tidy Loose ends. Keep the threads from this session that are still open. Remove what is finished, and move the rest into the doc where it belongs.
 
 3. Stop any process you started, by its PID, and confirm with `ps` that it is gone, unless the user asked for it to keep running. Name anything left running, with its PID, in the stamp.

@@ -20,6 +20,4 @@ Do all of this, then report. Never stop partway to ask.
 
 3. Sweep `TODO.md`. Bring Loose ends up to date with the chat. Loose ends are the threads you and the user had open and did not finish: what was left to discuss or decide. Give one a bullet with a bold name, one sentence of state, and the next move, and drop the ones that closed. Not a tiny thing, a finished job, or a fact that already has a home. The list may be empty. In Current and Someday, remove finished items. Never add one: new work is proposed in the report, one sentence each, and goes in only on the user's yes. If an item has grown into a plan, move the plan into the doc it points at, or into a new `plan-THING.md`, and leave the pointer. Renumber when an item leaves. When an item is finished, put its plan doc on the retire list. An item you are unsure about stays as it is.
 
-4. Read your Letter. If it is missing, write it. If it is over about 500 words, or holds lessons or history, rewrite it whole, short. Otherwise leave it, unless you have something to say.
-
-5. Report in a few lines: what you saved, and the Loose ends by name. If you have a TODO line to propose or a doc to retire, say how many, and bring them up one at a time when the user is ready. Never add an item to have one.
+4. Report in a few lines: what you saved, and the Loose ends by name. If you have a TODO line to propose or a doc to retire, say how many, and bring them up one at a time when the user is ready. Never add an item to have one.
