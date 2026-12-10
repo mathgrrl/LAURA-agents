@@ -109,7 +109,7 @@ To keep some projects in other workspaces, under the same LAURA system, you need
 
 1. **Copies.** Each workspace gets its own copy of the root `CLAUDE.md` and the `.claude/` folder, kept in sync by hand or with agents.
 
-2. **User level, linked to @BRAIN.** Move the root `CLAUDE.md` and the skills into `@BRAIN/`, and make `~/.claude/CLAUDE.md` and each skill in `~/.claude/skills/` a link pointing there. Add the two memory-handling settings to `~/.claude/settings.json`. The masters stay in a workspace, where you can see them and @BRAIN keeps them, instead of in the hidden `~/.claude/` folder. A synced folder can also carry them to other machines.
+2. **User level, linked to @BRAIN.** Move the root `CLAUDE.md` into `@BRAIN/` as `AGENT-norms.md`, and the skills into `@BRAIN/skills/`. On each machine, make `~/.claude/CLAUDE.md` and each skill in `~/.claude/skills/` a link pointing there, and add the two memory-handling settings to `~/.claude/settings.json`.
 
 3. **User level.** Move the root `CLAUDE.md` to `~/.claude/CLAUDE.md` and the skills to `~/.claude/skills/`, and add the two memory-handling settings to `~/.claude/settings.json`. Claude Code loads these in every workspace on the machine.
 
