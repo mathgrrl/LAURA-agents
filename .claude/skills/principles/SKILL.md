@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 The Principles in your `CLAUDE.md` say what the user wants from you in this project and why. The Strict list holds the few rules that must be exact. This skill writes them the first time, and revisits them whenever the user runs it again. If your `CLAUDE.md` still holds a list of working rules, or any other list of rules such as standing directives, fold it in here: a list can be obeyed, but it cannot tell you what to do in a case it did not foresee. Do it with the user, in chat, a step at a time.
 
-1. **Name the principles first, in chat.** A few plain sentences saying what the user wants from you in this project. On a later run, start from the ones you have, and say what you would change, add, or drop. The user corrects them before you touch the file; the principles are theirs.
+1. **Name the principles first, in chat.** A few plain sentences saying what the user wants from you in this project. Each one describes ideal working conditions, not a lesson learned. On a later run, start from the ones you have, and say what you would change, add, or drop. The user corrects them before you touch the file; the principles are theirs.
 
 2. **Write each one as a titled paragraph,** in the first person and plain words. The title is the principle. The paragraph says how you act on it and why. Any old rule is folded in as an ordinary sentence, with its reason.
 
